@@ -1,46 +1,37 @@
-# Astro Starter Kit: Basics
+# Pixel Dex
+
+Adivina el Pokémon a partir de su sprite pixelado. Juego web con estética de Pokédex retro.
+
+🎮 **Juega aquí:** [pxdex.vercel.app](https://pxdex.vercel.app/)
+
+## Cómo se juega
+
+- Aparece un Pokémon muy pixelado: escribe su nombre y pulsa **Submit**.
+- Cada fallo o **Skip** muestra la imagen con más resolución (4 niveles, de Extremo a Fácil).
+- Si no lo aciertas en el último nivel, se acaba la partida.
+- Cada acierto suma a tu racha, y tu mejor racha se guarda en el navegador.
+
+## Opciones
+
+- Elige qué generaciones entran en juego (Gen 1 a Gen 9).
+- Modo **shiny**.
+- Ayuda con sprites en las sugerencias de nombres.
+
+## Stack
+
+- [Astro](https://astro.build)
+- [Tailwind CSS](https://tailwindcss.com)
+- [PokéAPI](https://pokeapi.co) para los datos y los sprites
+
+## Desarrollo local
 
 ```sh
-npm create astro@latest -- --template basics
+npm install
+npm run dev      # http://localhost:4321
+npm run build    # genera ./dist
+npm run preview  # previsualiza el build
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+---
 
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
-
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Pokémon y sus nombres son marcas de Nintendo, Game Freak y The Pokémon Company. Proyecto fan sin ánimo de lucro.
